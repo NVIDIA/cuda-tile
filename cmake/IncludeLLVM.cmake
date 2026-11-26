@@ -26,7 +26,7 @@ macro(download_llvm_sources)
   include(FetchContent)
 
   set(LLVM_GIT_REPO "https://github.com/llvm/llvm-project.git")
-  set(LLVM_BUILD_COMMIT_HASH d6a4b2ad0b90fad43565a25f1cbcbac6e6857dde)
+  set(LLVM_BUILD_COMMIT_HASH b4e067331a4f0c1ebb3160fbc2352e3ca00a4c0b)
   message(STATUS "Downloading LLVM sources from ${LLVM_GIT_REPO}@${LLVM_BUILD_COMMIT_HASH} to ${LLVM_SOURCE_DIR}")
 
   # Set FetchContent directories. SOURCE_DIR and BINARY_DIR and SUBBUILD_DIR

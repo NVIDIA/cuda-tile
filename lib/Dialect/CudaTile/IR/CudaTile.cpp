@@ -551,7 +551,7 @@ static ParseResult parseDenseTypedElementsAttr(OpAsmParser &parser,
 
       int64_t intVal;
       if (parser.parseInteger(intVal))
-        return parser.emitError(loc, "expected integer value");
+        return failure();
 
       // Validate the integer fits in the target type
       if (failed(validateIntegerBounds(parser, intVal, prefixElementType, loc)))
